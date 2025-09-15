@@ -7,7 +7,6 @@
       name="viewport"
       content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1"
     />
-    <!-- Link Swiper's CSS -->
     <link rel="stylesheet" href="./swiper.min.css" />
     <link rel="stylesheet" href="./index.css" />
   </head>
@@ -15,8 +14,8 @@
   <body>
     <header class="header flex item-c">
       <img class="logo" src="./images/logo-text.webp" />
-      <div class="nav-mark"></div>
-      <nav class="nav-wrapper ml-auto">
+      <div id="nav-mark" class="nav-mark"></div>
+      <nav id="nav-wrapper" class="nav-wrapper ml-auto">
         <ul id="nav" class="flex item-c">
           <li>GlobeInflu</li>
           <li>About us</li>
@@ -25,16 +24,16 @@
           <li>Contact</li>
         </ul>
         <div id="nav-line" class="nav-line"></div>
-        <div class="menu-icon" id="menuIcon">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
       </nav>
+      <div class="menu-icon" id="menuIcon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
     </header>
     <!-- Swiper -->
     <div class="swiper vertical">
-      <div class="swiper-wrapper">
+      <div id="swiper-wrapper" class="swiper-wrapper">
         <div class="swiper-slide slide-1 flex column item-c">
           <h1>Influencers</h1>
           <h4>That Move Global Markets</h4>
@@ -43,7 +42,7 @@
         <div class="swiper-slide slide-2 flex column item-c">
           <h3>Who We Are?</h3>
           <p class="desc">GlobeInflu is a social digital marketing service provider. We founded in 2015 and headquartered in Shenzhen,China,with branches and offices in Hongkong and Singapore. </p>
-          <section class="list-1 flex">
+          <section class="list-1 scroll-view">
             <div class="flex column item-c">
               <img src="./images/slide-2/1.webp" />
               <h5>Title</h5>
@@ -64,7 +63,7 @@
         </div>
         <div class="swiper-slide slide-3 flex column item-c">
           <h3>Creators Impact</h3>
-          <section class="flex list-2">
+          <section class="list-2 scroll-view">
             <div class="card">
               <img class="num" src="./images//slide-3/1.webp" />
               <p class="title">Your Global Wingman</p>
@@ -89,7 +88,7 @@
         </div>
         <div class="swiper-slide slide-4 flex column item-c">
           <h3>Brands Partnership</h3>
-          <div class="tab-bar-wrap">
+          <div id="tab-bar-wrap" class="tab-bar-wrap">
             <div id="tab-bar" class="tab-bar flex">
               <p class="on">CapCut</p>
               <p>Lovart</p>
@@ -99,9 +98,48 @@
               <p>Pixverse</p>
             </div>
           </div>
-          <div class="swiper horizontal">
+          <div class="swiper horizontal cell">
             <div class="swiper-wrapper">
-              <div class="swiper-slide flex jcc">
+              <div class="swiper-slide flex jcc scroll-view">
+                <div class="grid flex wrap jcc">
+                  <div class="img-box">
+                    <img src="./images/case/1.webp" />
+                    <div class="cover flex column">
+                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
+                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
+                    </div>
+                  </div>
+                  <div class="img-box">
+                    <img src="./images/case/2.webp" />
+                    <div class="cover flex column">
+                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
+                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
+                    </div>
+                  </div>
+                  <div class="img-box">
+                    <img src="./images/case/3.webp" />
+                    <div class="cover flex column">
+                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
+                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
+                    </div>
+                  </div>
+                  <div class="img-box">
+                    <img src="./images/case/4.webp" />
+                    <div class="cover flex column">
+                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
+                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
+                    </div>
+                  </div>
+                  <div class="img-box">
+                    <img src="./images/case/5.webp" />
+                    <div class="cover flex column">
+                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
+                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide flex jcc scroll-view">
                 <div class="grid flex wrap jcc">
                   <div class="img-box">
                     <img src="./images/case/1.webp" />
@@ -147,7 +185,7 @@
                   </div>
                 </div>
               </div>
-              <div class="swiper-slide flex jcc">
+              <div class="swiper-slide flex jcc scroll-view">
                 <div class="grid flex wrap jcc">
                   <div class="img-box">
                     <img src="./images/case/1.webp" />
@@ -193,7 +231,7 @@
                   </div>
                 </div>
               </div>
-              <div class="swiper-slide flex jcc">
+              <div class="swiper-slide flex jcc scroll-view">
                 <div class="grid flex wrap jcc">
                   <div class="img-box">
                     <img src="./images/case/1.webp" />
@@ -239,7 +277,7 @@
                   </div>
                 </div>
               </div>
-              <div class="swiper-slide flex jcc">
+              <div class="swiper-slide flex jcc scroll-view">
                 <div class="grid flex wrap jcc">
                   <div class="img-box">
                     <img src="./images/case/1.webp" />
@@ -285,53 +323,7 @@
                   </div>
                 </div>
               </div>
-              <div class="swiper-slide flex jcc">
-                <div class="grid flex wrap jcc">
-                  <div class="img-box">
-                    <img src="./images/case/1.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                  <div class="img-box">
-                    <img src="./images/case/2.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                  <div class="img-box">
-                    <img src="./images/case/3.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                  <div class="img-box">
-                    <img src="./images/case/4.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                  <div class="img-box">
-                    <img src="./images/case/5.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                  <div class="img-box">
-                    <img src="./images/case/6.webp" />
-                    <div class="cover flex column">
-                      <p class="title">纪念碑谷2-“高校纪念碑谷化”视觉图</p>
-                      <p class="opacity-6">简介：联动十大高校产出“高校纪念碑谷化”视觉图，受到热烈追捧，引发学生群体大规模讨论，在微博掀起“纪念碑谷热”。其中福州大学图片被OFO小黄车虚拟月卡申请使用，形成二次传播。</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="swiper-slide flex jcc">
+              <div class="swiper-slide flex jcc scroll-view">
                 <div class="grid flex wrap jcc">
                   <div class="img-box">
                     <img src="./images/case/1.webp" />
@@ -382,7 +374,7 @@
         </div>
         <div class="swiper-slide slide-5 flex column item-c">
           <h3>Brands</h3>
-          <section class="brands flex wrap jcc">
+          <section id="brands" class="brands flex wrap jcc scroll-view">
             <div class="brand-box flex item-c jcc">
               <img src="./images/brands/1.webp" />
             </div>
@@ -446,13 +438,19 @@
       const nav = document.getElementById('nav');
       const navItem = nav.getElementsByTagName('li');
       const navItemArray = Array.from(navItem);
+      const navMark = document.getElementById('nav-mark');
+      const navWrapper = document.getElementById('nav-wrapper');
+      const tabBarWrap = document.getElementById('tab-bar-wrap')
       const tabBar = document.getElementById('tab-bar');
       const tabItem = tabBar.getElementsByTagName('p');
       const tabItemArray = Array.from(tabItem);
+      const swiperWrapper = document.getElementById('swiper-wrapper')
 
       const menuIcon = document.getElementById('menuIcon');
       menuIcon.addEventListener('click', function() {
         this.classList.toggle('active');
+        navMark.classList.toggle('active');
+        navWrapper.classList.toggle('active');
       });
 
       let currentNavIdx = 0
@@ -490,7 +488,7 @@
       });
 
       const swiper2 = new Swiper(".horizontal", {
-        autoHeight: true,
+        // autoHeight: true,
         // effect: "coverflow",
         // slidesPerView: 1
         // grabCursor: true,
@@ -519,6 +517,9 @@
           if (index !== -1) {
             setNavLineLeft(index);
             swiper.slideTo(index);
+            menuIcon.classList.remove('active');
+            navMark.classList.remove('active');
+            navWrapper.classList.remove('active');
           }
         }
       });
@@ -537,10 +538,45 @@
           
           if (index !== -1) {
             swiper2.slideTo(index);
+            tabBarWrap.scrollLeft = event.target.offsetLeft - (tabBarWrap.offsetWidth - event.target.offsetWidth) * 0.5;
           }
         }
       });
 
+      swiperWrapper.addEventListener('wheel', function(event) {
+        const objectTarget = event.target.closest('.scroll-view')
+        if (objectTarget) {
+          const scrollTop = objectTarget.scrollTop;
+          const scrollHeight = objectTarget.scrollHeight;
+          const clientHeight = objectTarget.clientHeight;
+
+          if (!((event.deltaY < 0 && scrollTop <= 1) || (event.deltaY > 0 && scrollTop + clientHeight >= scrollHeight))) {
+            event.stopPropagation();
+          }
+        }
+      });
+
+      let touchStart = 0, touchEnd = 0;
+      swiperWrapper.addEventListener('touchstart', function(event) {
+        const objectTarget = event.target.closest('.scroll-view')
+        if (objectTarget) {
+          const scrollTop = objectTarget.scrollTop;
+          const scrollHeight = objectTarget.scrollHeight;
+          const clientHeight = objectTarget.clientHeight;
+          touchStart = event.touches[0].clientY;
+          if (!(touchStart === touchEnd || (touchStart < touchEnd && scrollTop <= 1) || (touchStart > touchEnd && scrollTop + clientHeight >= scrollHeight))) {
+            event.stopPropagation();
+          }
+        }
+      });
+
+      swiperWrapper.addEventListener('touchmove', function(event) {
+        const objectTarget = event.target.closest('.scroll-view')
+        if (objectTarget) {
+          touchEnd = event.touches[0].clientY;
+        }
+      });
+        
       window.onresize = function() {
         setNavLineLeft(currentNavIdx)
       }
