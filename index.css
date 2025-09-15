@@ -191,19 +191,19 @@ nav li {
 
 .vertical .swiper-slide h3 {
   font-size: 32px;
-  margin-top: 229px;
+  margin-top: clamp(50px, 18vh, 230px);
 }
 
 .swiper-pagination-vertical.swiper-pagination-bullets .swiper-pagination-bullet,
 .swiper-vertical > .swiper-pagination-bullets .swiper-pagination-bullet {
-  width: 16px;
-  height: 16px;
-  border: 1px solid transparent;
+  /* border: 1px solid transparent; */
   background: none;
   display: flex;
   justify-content: center;
   align-items: center;
   opacity: 1;
+  width: 16px;
+  height: 16px;
 }
 
 .swiper-pagination-vertical.swiper-pagination-bullets
@@ -214,20 +214,33 @@ nav li {
   margin-top: -22px;
 }
 
-.swiper-pagination-bullet::after {
+.swiper-pagination-bullet::after,
+.swiper-pagination-bullet::before {
+  position: absolute;
   display: block;
   content: "";
-  width: 4px;
-  height: 4px;
-  background-color: #fff;
-  border-radius: 2px;
+  width: 0;
+  height: 0;
+  border-radius: 16px;
+  border: 2px solid #fff;
 }
 
 .swiper-pagination-vertical.swiper-pagination-bullets
   .swiper-pagination-bullet-active,
 .swiper-vertical > .swiper-pagination-bullets .swiper-pagination-bullet-active {
-  border-color: #fff;
+  /* border-color: #fff; */
   background: none;
+}
+
+.swiper-pagination-vertical.swiper-pagination-bullets
+  .swiper-pagination-bullet-active::after,
+.swiper-vertical
+  > .swiper-pagination-bullets
+  .swiper-pagination-bullet-active::after {
+  width: 16px;
+  height: 16px;
+  border-width: 1px;
+  transition: width 0.3s ease-in-out, height 0.3s ease-in-out;
 }
 
 .slide-1 {
