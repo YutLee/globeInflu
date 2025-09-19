@@ -37,12 +37,12 @@
       <div id="swiper-wrapper" class="swiper-wrapper">
         <div class="swiper-slide slide-1 flex column item-c">
           <h1>Influencers</h1>
-          <h4>That Move Global Markets</h4>
+          <h2>That Move Global Markets</h2>
           <img id="icon-next" class="icon-next" src="./images/icon-next.webp" />
         </div>
         <div class="swiper-slide slide-2 flex column item-c">
           <h3>Who We Are?</h3>
-          <p class="desc">GlobeInflu is a social digital marketing service provider. We founded in 2015 and headquartered in Shenzhen,China,with branches and offices in Hongkong and Singapore. </p>
+          <p class="desc">GlobeInflu is a social digital marketing service provider. We founded in 2015 and headquartered in Shenzhen,China,with branches and offices in Hongkong and Singapore.  </p>
           <section class="list-1 scroll-view">
             <div class="flex column item-c">
               <img src="./images/slide-2/1.webp" />
@@ -551,7 +551,7 @@
           const scrollHeight = objectTarget.scrollHeight;
           const clientHeight = objectTarget.clientHeight;
 
-          if (!((event.deltaY < 0 && scrollTop <= 1) || (event.deltaY > 0 && scrollTop + clientHeight >= scrollHeight))) {
+          if (!((event.deltaY < 0 && scrollTop <= 1) || (event.deltaY > 0 && scrollTop + clientHeight >= scrollHeight - 1))) {
             event.stopPropagation();
           }
         }
@@ -565,7 +565,7 @@
           const scrollHeight = objectTarget.scrollHeight;
           const clientHeight = objectTarget.clientHeight;
           touchStart = event.touches[0].clientY;
-          if (!(touchStart === touchEnd || (touchStart < touchEnd && scrollTop <= 1) || (touchStart > touchEnd && scrollTop + clientHeight >= scrollHeight))) {
+          if (!(touchStart === touchEnd || (touchStart < touchEnd && scrollTop <= 1) || (touchStart > touchEnd && scrollTop + clientHeight >= scrollHeight - 1))) {
             event.stopPropagation();
           }
         }
